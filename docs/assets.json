@@ -1,0 +1,47 @@
+[
+  {
+    "id": "3914189",
+    "file": "beans.webp",
+    "source": "https://www.pexels.com/photo/coffee-beans-in-close-up-photography-3914189/",
+    "download": "https://images.pexels.com/photos/3914189/pexels-photo-3914189.jpeg",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/legal-pages/license/",
+    "credit": "Pexels; fotógrafo identificado na página de origem vinculada",
+    "changes": "Conversão WebP e redimensionamento; conteúdo fotográfico preservado.",
+    "sha256_original": "330215e1390ceaa5407f6061b55bdcf40ae83b14f35842f4210cfd92f8306602",
+    "dimensions": [
+      1500,
+      1500
+    ]
+  },
+  {
+    "id": "3224935",
+    "file": "filter.webp",
+    "source": "https://www.pexels.com/photo/coffee-filter-3224935/",
+    "download": "https://images.pexels.com/photos/3224935/pexels-photo-3224935.jpeg",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/legal-pages/license/",
+    "credit": "Pexels; fotógrafo identificado na página de origem vinculada",
+    "changes": "Conversão WebP e redimensionamento; conteúdo fotográfico preservado.",
+    "sha256_original": "ce229e7a0aa5358f00501e02b4a8382f1eac6e9a6a522dcb598f0b1894032031",
+    "dimensions": [
+      1500,
+      1005
+    ]
+  },
+  {
+    "id": "12247242",
+    "file": "press.webp",
+    "source": "https://www.pexels.com/photo/photo-of-a-french-press-coffee-maker-12247242/",
+    "download": "https://images.pexels.com/photos/12247242/pexels-photo-12247242.jpeg",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/legal-pages/license/",
+    "credit": "Pexels; fotógrafo identificado na página de origem vinculada",
+    "changes": "Conversão WebP e redimensionamento; conteúdo fotográfico preservado.",
+    "sha256_original": "6a02ecb971f92eb39998fefb843d965e7ac6b47f6ecd4a7717c27f07973c7cd4",
+    "dimensions": [
+      1000,
+      1500
+    ]
+  }
+]
